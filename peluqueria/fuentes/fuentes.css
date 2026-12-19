@@ -1,0 +1,16 @@
+@font-face {
+  font-family: 'League Spartan';
+  font-style: normal;
+  font-weight: 500 800;
+  font-display: swap;
+  src: url('league-spartan-500_800.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url('jost-400_600.woff2') format('woff2');
+}
+
