@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Webs para negocios de barrio · Seis diseños para elegir</title>
+  <meta name="description" content="Seis diseños de web para peluquerías, barberías y centros de estética de Madrid. Pulsa uno para verlo entero.">
+  <meta name="robots" content="noindex">
+  <link rel="preload" href="peluqueria-salon/fuentes/bodoni-moda-italica-400_500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="peluqueria-salon/fuentes/fuentes.css">
+  <style>
+    :root{
+      --papel:#f4f0ea; --tinta:#1d1a17; --gris:#635b53; --linea:#d8cfc4; --acento:#8a5444;
+      --serif:'Bodoni Moda', Georgia, serif; --sans:'Hanken Grotesk', system-ui, sans-serif;
+      --margen:clamp(1.25rem, 4vw, 4rem);
+    }
+    *{box-sizing:border-box}
+    html{-webkit-text-size-adjust:100%}
+    body{margin:0;background:var(--papel);color:var(--tinta);font:400 1.0625rem/1.55 var(--sans)}
+    a{color:inherit}
+    img{display:block;max-width:100%;height:auto}
+
+    .cabeza{padding:clamp(3.5rem,9vw,8rem) var(--margen) clamp(2.5rem,6vw,5rem);max-width:90rem;margin:0 auto}
+    .cabeza h1{font:400 clamp(2.6rem,7.4vw,6.4rem)/1.14 var(--serif);letter-spacing:-.02em;margin:0;max-width:14ch}
+    .cabeza h1 em{font-style:italic;font-weight:400}
+    .cabeza p{margin:1.75rem 0 0;max-width:36rem;color:var(--gris);font-size:clamp(1.05rem,1.4vw,1.2rem)}
+
+    .sector{border-top:1px solid var(--linea);padding:clamp(2.25rem,5vw,4rem) var(--margen);max-width:90rem;margin:0 auto;
+      display:grid;grid-template-columns:minmax(12rem,1fr) 3fr;gap:clamp(1.5rem,4vw,4rem)}
+    .sector h2{font:italic 400 clamp(2rem,3.6vw,3.2rem)/1 var(--serif);margin:0;position:sticky;top:2rem;align-self:start}
+    .pares{display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(1.25rem,3vw,2.5rem);align-items:start}
+    .sector:nth-of-type(even) .pares{grid-template-columns:1.25fr 1fr}
+
+    .demo{display:block;text-decoration:none;outline-offset:6px}
+    .demo figure{margin:0;overflow:hidden;background:var(--linea);aspect-ratio:4/3}
+    .demo img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.16,1,.3,1)}
+    .demo:hover img,.demo:focus-visible img{transform:scale(1.04)}
+    .demo .tipo{display:block;margin-top:1.1rem;font-size:.8125rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--acento)}
+    .demo h3{font:500 clamp(1.5rem,2.2vw,1.95rem)/1.1 var(--serif);margin:.35rem 0 0}
+    .demo h3 small{font:400 1rem var(--sans);color:var(--gris);margin-left:.4rem}
+    .demo p{margin:.5rem 0 0;color:var(--gris);max-width:34rem}
+    .demo .ver{display:inline-block;margin-top:.9rem;font-weight:600;border-bottom:1px solid currentColor;padding-bottom:2px}
+    .demo:hover .ver{color:var(--acento)}
+    .demo:focus-visible{outline:2px solid var(--acento)}
+
+    .pie{border-top:1px solid var(--linea);padding:2.5rem var(--margen) 3rem;max-width:90rem;margin:0 auto;color:var(--gris);font-size:.9375rem}
+    .pie p{margin:0;max-width:44rem}
+
+    @media (max-width:860px){
+      .sector{grid-template-columns:1fr}
+      .sector h2{position:static}
+    }
+    @media (max-width:600px){
+      .pares,.sector:nth-of-type(even) .pares{grid-template-columns:1fr;gap:2.5rem}
+    }
+    @media (prefers-reduced-motion:reduce){ .demo img{transition:none} .demo:hover img,.demo:focus-visible img{transform:none} }
+  </style>
+</head>
+<body>
+  <header class="cabeza">
+    <h1>Una web hecha para <em>tu negocio</em> de barrio</h1>
+    <p>Seis diseños, dos por sector: uno sencillo, de una sola página directa, y otro más completo. Pulsa cualquiera para verlo entero, también en el móvil.</p>
+  </header>
+
+  <main>
+    <section class="sector" aria-labelledby="s-pelu">
+      <h2 id="s-pelu">Peluquería</h2>
+      <div class="pares">
+        <a class="demo" href="peluqueria/">
+          <figure><img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&amp;fit=crop&amp;w=900&amp;h=675&amp;q=70" alt="" width="900" height="675" loading="lazy"></figure>
+          <span class="tipo">Sencilla</span>
+          <h3>Casa Melena <small>Chamberí</small></h3>
+          <p>Una página directa: servicios con precio, fotos, opiniones, horario y cómo llegar.</p>
+          <span class="ver">Ver la web</span>
+        </a>
+        <a class="demo" href="peluqueria-salon/">
+          <figure><img src="https://images.unsplash.com/photo-1554519934-e32b1629d9ee?auto=format&amp;fit=crop&amp;w=900&amp;h=675&amp;q=70" alt="" width="900" height="675" loading="lazy"></figure>
+          <span class="tipo">Completa</span>
+          <h3>Galerna <small>Malasaña</small></h3>
+          <p>Estilo revista: antes y después deslizable, galería por técnica, equipo, novias y preguntas frecuentes.</p>
+          <span class="ver">Ver la web</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="sector" aria-labelledby="s-barba">
+      <h2 id="s-barba">Barbería</h2>
+      <div class="pares">
+        <a class="demo" href="barberia-club/">
+          <figure><img src="https://images.unsplash.com/photo-1773904215697-e6c21fc27ac2?auto=format&amp;fit=crop&amp;w=900&amp;h=675&amp;q=70" alt="" width="900" height="675" loading="lazy"></figure>
+          <span class="tipo">Completa</span>
+          <h3>Hierro &amp; Espuma <small>Tetuán</small></h3>
+          <p>Negro y oro: la historia de la casa, carta de precios, cómo funciona la cita, barberos y trabajos.</p>
+          <span class="ver">Ver la web</span>
+        </a>
+        <a class="demo" href="barberia/">
+          <figure><img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&amp;fit=crop&amp;w=900&amp;h=675&amp;q=70" alt="" width="900" height="675" loading="lazy"></figure>
+          <span class="tipo">Sencilla</span>
+          <h3>Navaja Lenta <small>Lavapiés</small></h3>
+          <p>Una página directa: servicios con precio, fotos, opiniones, horario y cómo llegar.</p>
+          <span class="ver">Ver la web</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="sector" aria-labelledby="s-estetica">
+      <h2 id="s-estetica">Estética y uñas</h2>
+      <div class="pares">
+        <a class="demo" href="estetica/">
+          <figure><img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&amp;fit=crop&amp;w=900&amp;h=675&amp;q=70" alt="" width="900" height="675" loading="lazy"></figure>
+          <span class="tipo">Sencilla</span>
+          <h3>Lacada <small>Salamanca</small></h3>
+          <p>Una página directa: servicios con precio, fotos, opiniones, horario y cómo llegar.</p>
+          <span class="ver">Ver la web</span>
+        </a>
+        <a class="demo" href="estetica-clinica/">
+          <figure><img src="https://images.unsplash.com/photo-1581182800629-7d90925ad072?auto=format&amp;fit=crop&amp;w=900&amp;h=675&amp;q=70" alt="" width="900" height="675" loading="lazy"></figure>
+          <span class="tipo">Completa</span>
+          <h3>Linde <small>Retiro</small></h3>
+          <p>Marfil y piedra: tratamientos por categoría, precios con duración, antes y después y tarjeta regalo.</p>
+          <span class="ver">Ver la web</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>Los negocios de estas muestras son inventados. Tu web lleva tu nombre, tus precios, tu horario y tus fotos.</p>
+  </footer>
+</body>
+</html>
