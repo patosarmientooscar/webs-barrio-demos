@@ -3,129 +3,238 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Webs para negocios de barrio · Seis diseños para elegir</title>
-  <meta name="description" content="Seis diseños de web para peluquerías, barberías y centros de estética de Madrid. Pulsa uno para verlo entero.">
+  <title>Nuestras plantillas · Elige tu negocio</title>
+  <meta name="description" content="Plantillas de web para barberías, peluquerías y centros de estética de Madrid. Elige tu negocio y mira las dos que tenemos para él.">
   <meta name="robots" content="noindex">
-  <link rel="preload" href="peluqueria-salon/fuentes/bodoni-moda-italica-400_500.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="peluqueria-salon/fuentes/fuentes.css">
+  <meta name="theme-color" content="#15120f">
+  <link rel="preload" href="peluqueria/fuentes/league-spartan-500_800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="peluqueria/fuentes/fuentes.css">
   <style>
     :root{
-      --papel:#f4f0ea; --tinta:#1d1a17; --gris:#635b53; --linea:#d8cfc4; --acento:#8a5444;
-      --serif:'Bodoni Moda', Georgia, serif; --sans:'Hanken Grotesk', system-ui, sans-serif;
-      --margen:clamp(1.25rem, 4vw, 4rem);
+      --fondo:#15120f; --fondo-2:#211d19; --crema:#f3ede4; --gris:#b4aba0; --acento:#e2552d;
+      --titulo:'League Spartan', 'Arial Black', sans-serif; --texto:'Jost', system-ui, sans-serif;
+      --margen:clamp(1rem, 3vw, 2.5rem); --curva:cubic-bezier(.16,1,.3,1);
     }
     *{box-sizing:border-box}
     html{-webkit-text-size-adjust:100%}
-    body{margin:0;background:var(--papel);color:var(--tinta);font:400 1.0625rem/1.55 var(--sans)}
+    body{margin:0;background:var(--fondo);color:var(--crema);font:400 1rem/1.45 var(--texto)}
     a{color:inherit}
-    img{display:block;max-width:100%;height:auto}
+    button{font:inherit;color:inherit}
 
-    .cabeza{padding:clamp(3.5rem,9vw,8rem) var(--margen) clamp(2.5rem,6vw,5rem);max-width:90rem;margin:0 auto}
-    .cabeza h1{font:400 clamp(2.6rem,7.4vw,6.4rem)/1.14 var(--serif);letter-spacing:-.02em;margin:0;max-width:14ch}
-    .cabeza h1 em{font-style:italic;font-weight:400}
-    .cabeza p{margin:1.75rem 0 0;max-width:36rem;color:var(--gris);font-size:clamp(1.05rem,1.4vw,1.2rem)}
+    /* Portada: todo en una pantalla */
+    .portada{min-height:100dvh;display:grid;grid-template-rows:auto 1fr;gap:clamp(1.25rem,3.5vh,2.75rem);padding:clamp(1.5rem,6vh,4.5rem) var(--margen) var(--margen)}
+    .cabeza{text-align:center}
+    .cabeza h1{font:800 clamp(2.9rem,9vw,8.5rem)/.9 var(--titulo);letter-spacing:-.035em;margin:0}
+    .cabeza .elige{font:700 clamp(1.25rem,2.6vw,2.1rem)/1.1 var(--titulo);letter-spacing:-.01em;color:var(--acento);margin:.5em 0 0}
+    .cabeza .oferta{margin:.85rem auto 0;color:var(--gris);font-size:clamp(.95rem,1.2vw,1.1rem)}
+    .cabeza .oferta b{color:var(--crema);font-weight:600}
 
-    .sector{border-top:1px solid var(--linea);padding:clamp(2.25rem,5vw,4rem) var(--margen);max-width:90rem;margin:0 auto;
-      display:grid;grid-template-columns:minmax(12rem,1fr) 3fr;gap:clamp(1.5rem,4vw,4rem)}
-    .sector h2{font:italic 400 clamp(2rem,3.6vw,3.2rem)/1 var(--serif);margin:0;position:sticky;top:2rem;align-self:start}
-    .pares{display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(1.25rem,3vw,2.5rem);align-items:start}
-    .sector:nth-of-type(even) .pares{grid-template-columns:1.25fr 1fr}
+    .sectores{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(.6rem,1.4vw,1.25rem);min-height:0}
+    .sector{position:relative;overflow:hidden;border:0;padding:0;margin:0;background:var(--fondo-2);cursor:pointer;text-align:left;
+      min-height:clamp(15rem,40vh,40rem);border-radius:4px;isolation:isolate}
+    .sector img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1s var(--curva)}
+    .sector::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgba(21,18,15,.92) 0%,rgba(21,18,15,.35) 45%,rgba(21,18,15,.08) 100%)}
+    .sector .rotulo{position:absolute;left:clamp(1rem,2vw,1.75rem);right:clamp(1rem,2vw,1.75rem);bottom:clamp(1rem,2vw,1.6rem);display:flex;align-items:flex-end;justify-content:space-between;gap:1rem}
+    .sector strong{display:block;font:800 clamp(1.9rem,3.4vw,3.2rem)/.95 var(--titulo);letter-spacing:-.03em}
+    .sector small{display:block;margin-top:.45rem;font-size:.95rem;color:var(--gris)}
+    .sector .mas{flex:none;width:2.9rem;height:2.9rem;border-radius:50%;background:var(--crema);color:var(--fondo);display:grid;place-items:center;transition:background .3s,color .3s,transform .5s var(--curva)}
+    .sector:hover img,.sector:focus-visible img{transform:scale(1.05)}
+    .sector:hover .mas,.sector:focus-visible .mas{background:var(--acento);color:var(--crema);transform:rotate(90deg)}
+    .sector:focus-visible{outline:3px solid var(--acento);outline-offset:3px}
 
-    .demo{display:block;text-decoration:none;outline-offset:6px}
-    .demo figure{margin:0;overflow:hidden;background:var(--linea);aspect-ratio:4/3}
-    .demo img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.16,1,.3,1)}
-    .demo:hover img,.demo:focus-visible img{transform:scale(1.04)}
-    .demo .tipo{display:block;margin-top:1.1rem;font-size:.8125rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--acento)}
-    .demo h3{font:500 clamp(1.5rem,2.2vw,1.95rem)/1.1 var(--serif);margin:.35rem 0 0}
-    .demo h3 small{font:400 1rem var(--sans);color:var(--gris);margin-left:.4rem}
-    .demo p{margin:.5rem 0 0;color:var(--gris);max-width:34rem}
-    .demo .ver{display:inline-block;margin-top:.9rem;font-weight:600;border-bottom:1px solid currentColor;padding-bottom:2px}
-    .demo:hover .ver{color:var(--acento)}
-    .demo:focus-visible{outline:2px solid var(--acento)}
+    /* Panel con las dos plantillas */
+    dialog{border:0;padding:0;margin:auto;background:var(--fondo);color:var(--crema);width:min(100% - 2*var(--margen), 92rem);height:min(100dvh - 2*var(--margen), 58rem);max-width:none;max-height:none;border-radius:6px}
+    dialog:focus{outline:none}
+    dialog::backdrop{background:rgba(10,8,7,.78)}
+    dialog[open]{animation:entra .55s var(--curva)}
+    dialog[open]::backdrop{animation:aparece .4s ease-out}
+    .panel{height:100%;display:grid;grid-template-rows:auto 1fr auto;gap:clamp(.75rem,2vh,1.25rem);padding:clamp(1rem,2.4vw,2rem)}
+    .panel header{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+    .panel h2{font:800 clamp(1.9rem,4vw,3.6rem)/.95 var(--titulo);letter-spacing:-.03em;margin:0}
+    .panel h2 span{color:var(--acento)}
+    .cerrar{display:inline-flex;align-items:center;gap:.5rem;border:1px solid rgba(243,237,228,.3);background:transparent;border-radius:999px;padding:.65rem 1.1rem;cursor:pointer;font-weight:600;transition:background .25s,color .25s}
+    .cerrar:hover,.cerrar:focus-visible{background:var(--crema);color:var(--fondo)}
+    .cerrar:focus-visible{outline:3px solid var(--acento);outline-offset:2px}
+    .dos{display:grid;grid-template-columns:1fr 1fr;gap:clamp(.6rem,1.4vw,1.25rem);min-height:0}
+    .plantilla{position:relative;overflow:hidden;display:block;text-decoration:none;background:var(--fondo-2);border-radius:4px;isolation:isolate;min-height:12rem}
+    .plantilla img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1s var(--curva)}
+    .plantilla::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgba(21,18,15,.95) 0%,rgba(21,18,15,.45) 50%,rgba(21,18,15,.05) 100%)}
+    .plantilla .info{position:absolute;left:0;right:0;bottom:0;padding:clamp(1rem,2.2vw,2rem)}
+    .plantilla .tipo{display:inline-block;font:700 .8rem/1 var(--titulo);letter-spacing:.08em;text-transform:uppercase;background:var(--crema);color:var(--fondo);padding:.45rem .6rem .35rem;border-radius:3px}
+    .plantilla .tipo--completa{background:var(--acento);color:var(--crema)}
+    .plantilla h3{font:800 clamp(1.7rem,3vw,2.8rem)/1 var(--titulo);letter-spacing:-.03em;margin:.7rem 0 0}
+    .plantilla p{margin:.45rem 0 0;color:var(--gris);max-width:32rem}
+    .plantilla .ver{display:inline-flex;align-items:center;gap:.55rem;margin-top:1rem;font-weight:600;background:var(--crema);color:var(--fondo);padding:.75rem 1.2rem;border-radius:999px;transition:background .25s,color .25s}
+    .plantilla:hover img,.plantilla:focus-visible img{transform:scale(1.04)}
+    .plantilla:hover .ver,.plantilla:focus-visible .ver{background:var(--acento);color:var(--crema)}
+    .plantilla:focus-visible{outline:3px solid var(--acento);outline-offset:3px}
+    .panel .nota{margin:0;color:var(--gris);font-size:.875rem}
+    dialog[open] .plantilla{animation:sube .7s var(--curva) both}
+    dialog[open] .plantilla + .plantilla{animation-delay:.08s}
 
-    .pie{border-top:1px solid var(--linea);padding:2.5rem var(--margen) 3rem;max-width:90rem;margin:0 auto;color:var(--gris);font-size:.9375rem}
-    .pie p{margin:0;max-width:44rem}
+    @keyframes entra{from{opacity:0;transform:translateY(24px) scale(.985)}to{opacity:1;transform:none}}
+    @keyframes aparece{from{opacity:0}to{opacity:1}}
+    @keyframes sube{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
 
-    @media (max-width:860px){
-      .sector{grid-template-columns:1fr}
-      .sector h2{position:static}
+    @media (max-width:760px){
+      .portada{gap:1.1rem}
+      .sectores{grid-template-columns:1fr;grid-auto-rows:1fr}
+      .sector{min-height:7.5rem}
+      .sector .mas{width:2.5rem;height:2.5rem}
+      .dos{grid-template-columns:1fr;grid-auto-rows:1fr}
+      .plantilla p{display:none}
+      .plantilla .ver{margin-top:.75rem;padding:.65rem 1rem}
+      .panel .nota{display:none}
+      dialog{width:100%;height:100dvh;border-radius:0}
     }
-    @media (max-width:600px){
-      .pares,.sector:nth-of-type(even) .pares{grid-template-columns:1fr;gap:2.5rem}
+    @media (prefers-reduced-motion:reduce){
+      *,*::before,*::after,dialog[open],dialog[open]::backdrop{animation:none!important;transition:none!important}
+      .sector:hover img,.plantilla:hover img{transform:none}
     }
-    @media (prefers-reduced-motion:reduce){ .demo img{transition:none} .demo:hover img,.demo:focus-visible img{transform:none} }
   </style>
 </head>
 <body>
-  <header class="cabeza">
-    <h1>Una web hecha para <em>tu negocio</em> de barrio</h1>
-    <p>Seis diseños, dos por sector: uno sencillo, de una sola página directa, y otro más completo. Pulsa cualquiera para verlo entero, también en el móvil.</p>
-  </header>
+  <main class="portada">
+    <header class="cabeza">
+      <h1>Nuestras plantillas</h1>
+      <p class="elige">Elige tu negocio</p>
+      <p class="oferta">Tu web por <b>70 €</b>, pago único. <b>Lista en 3 días.</b></p>
+    </header>
 
-  <main>
-    <section class="sector" aria-labelledby="s-pelu">
-      <h2 id="s-pelu">Peluquería</h2>
-      <div class="pares">
-        <a class="demo" href="peluqueria/">
-          <figure><img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&amp;fit=crop&amp;w=900&amp;h=675&amp;q=70" alt="" width="900" height="675" loading="lazy"></figure>
-          <span class="tipo">Sencilla</span>
-          <h3>Casa Melena <small>Chamberí</small></h3>
-          <p>Una página directa: servicios con precio, fotos, opiniones, horario y cómo llegar.</p>
-          <span class="ver">Ver la web</span>
-        </a>
-        <a class="demo" href="peluqueria-salon/">
-          <figure><img src="https://images.unsplash.com/photo-1554519934-e32b1629d9ee?auto=format&amp;fit=crop&amp;w=900&amp;h=675&amp;q=70" alt="" width="900" height="675" loading="lazy"></figure>
-          <span class="tipo">Completa</span>
-          <h3>Galerna <small>Malasaña</small></h3>
-          <p>Estilo revista: antes y después deslizable, galería por técnica, equipo, novias y preguntas frecuentes.</p>
-          <span class="ver">Ver la web</span>
-        </a>
-      </div>
-    </section>
-
-    <section class="sector" aria-labelledby="s-barba">
-      <h2 id="s-barba">Barbería</h2>
-      <div class="pares">
-        <a class="demo" href="barberia-club/">
-          <figure><img src="https://images.unsplash.com/photo-1773904215697-e6c21fc27ac2?auto=format&amp;fit=crop&amp;w=900&amp;h=675&amp;q=70" alt="" width="900" height="675" loading="lazy"></figure>
-          <span class="tipo">Completa</span>
-          <h3>Hierro &amp; Espuma <small>Tetuán</small></h3>
-          <p>Negro y oro: la historia de la casa, carta de precios, cómo funciona la cita, barberos y trabajos.</p>
-          <span class="ver">Ver la web</span>
-        </a>
-        <a class="demo" href="barberia/">
-          <figure><img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&amp;fit=crop&amp;w=900&amp;h=675&amp;q=70" alt="" width="900" height="675" loading="lazy"></figure>
-          <span class="tipo">Sencilla</span>
-          <h3>Navaja Lenta <small>Lavapiés</small></h3>
-          <p>Una página directa: servicios con precio, fotos, opiniones, horario y cómo llegar.</p>
-          <span class="ver">Ver la web</span>
-        </a>
-      </div>
-    </section>
-
-    <section class="sector" aria-labelledby="s-estetica">
-      <h2 id="s-estetica">Estética y uñas</h2>
-      <div class="pares">
-        <a class="demo" href="estetica/">
-          <figure><img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&amp;fit=crop&amp;w=900&amp;h=675&amp;q=70" alt="" width="900" height="675" loading="lazy"></figure>
-          <span class="tipo">Sencilla</span>
-          <h3>Lacada <small>Salamanca</small></h3>
-          <p>Una página directa: servicios con precio, fotos, opiniones, horario y cómo llegar.</p>
-          <span class="ver">Ver la web</span>
-        </a>
-        <a class="demo" href="estetica-clinica/">
-          <figure><img src="https://images.unsplash.com/photo-1581182800629-7d90925ad072?auto=format&amp;fit=crop&amp;w=900&amp;h=675&amp;q=70" alt="" width="900" height="675" loading="lazy"></figure>
-          <span class="tipo">Completa</span>
-          <h3>Linde <small>Retiro</small></h3>
-          <p>Marfil y piedra: tratamientos por categoría, precios con duración, antes y después y tarjeta regalo.</p>
-          <span class="ver">Ver la web</span>
-        </a>
-      </div>
-    </section>
+    <nav class="sectores" aria-label="Elige tu negocio">
+      <button class="sector" type="button" data-abre="p-barberias" aria-haspopup="dialog">
+        <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&amp;fit=crop&amp;w=1000&amp;h=1100&amp;q=70" alt="" width="1000" height="1100" fetchpriority="high">
+        <span class="rotulo">
+          <span><strong>Barberías</strong><small>2 plantillas</small></span>
+          <span class="mas" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M9 2v14M2 9h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span>
+        </span>
+      </button>
+      <button class="sector" type="button" data-abre="p-peluquerias" aria-haspopup="dialog">
+        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&amp;fit=crop&amp;w=1000&amp;h=1100&amp;q=70" alt="" width="1000" height="1100" fetchpriority="high">
+        <span class="rotulo">
+          <span><strong>Peluquerías</strong><small>2 plantillas</small></span>
+          <span class="mas" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M9 2v14M2 9h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span>
+        </span>
+      </button>
+      <button class="sector" type="button" data-abre="p-estetica" aria-haspopup="dialog">
+        <img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&amp;fit=crop&amp;w=1000&amp;h=1100&amp;q=70" alt="" width="1000" height="1100" fetchpriority="high">
+        <span class="rotulo">
+          <span><strong>Estética</strong><small>2 plantillas</small></span>
+          <span class="mas" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 18 18"><path d="M9 2v14M2 9h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span>
+        </span>
+      </button>
+    </nav>
   </main>
 
-  <footer class="pie">
-    <p>Los negocios de estas muestras son inventados. Tu web lleva tu nombre, tus precios, tu horario y tus fotos.</p>
-  </footer>
+  <dialog id="p-barberias" autofocus aria-labelledby="t-barberias">
+    <div class="panel">
+      <header>
+        <h2 id="t-barberias">Barberías<span>.</span></h2>
+        <button class="cerrar" type="button" data-cierra>
+          <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 2l10 10M12 2L2 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Cerrar
+        </button>
+      </header>
+      <div class="dos">
+        <a class="plantilla" href="barberia/">
+          <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&amp;fit=crop&amp;w=1100&amp;h=900&amp;q=70" alt="" width="1100" height="900" loading="lazy">
+          <span class="info">
+            <span class="tipo">Sencilla</span>
+            <h3>Navaja Lenta</h3>
+            <p>Una sola página directa: servicios con precio, fotos, opiniones, horario y cómo llegar.</p>
+            <span class="ver">Ver la plantilla</span>
+          </span>
+        </a>
+        <a class="plantilla" href="barberia-club/">
+          <img src="https://images.unsplash.com/photo-1773904215697-e6c21fc27ac2?auto=format&amp;fit=crop&amp;w=1100&amp;h=900&amp;q=70" alt="" width="1100" height="900" loading="lazy">
+          <span class="info">
+            <span class="tipo tipo--completa">Completa</span>
+            <h3>Hierro &amp; Espuma</h3>
+            <p>Negro y oro: historia de la casa, carta de precios, cómo funciona la cita, barberos y trabajos.</p>
+            <span class="ver">Ver la plantilla</span>
+          </span>
+        </a>
+      </div>
+      <p class="nota">Los negocios de muestra son inventados. Tu web lleva tu nombre, tus precios, tu horario y tus fotos.</p>
+    </div>
+  </dialog>
+
+  <dialog id="p-peluquerias" autofocus aria-labelledby="t-peluquerias">
+    <div class="panel">
+      <header>
+        <h2 id="t-peluquerias">Peluquerías<span>.</span></h2>
+        <button class="cerrar" type="button" data-cierra>
+          <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 2l10 10M12 2L2 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Cerrar
+        </button>
+      </header>
+      <div class="dos">
+        <a class="plantilla" href="peluqueria/">
+          <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&amp;fit=crop&amp;w=1100&amp;h=900&amp;q=70" alt="" width="1100" height="900" loading="lazy">
+          <span class="info">
+            <span class="tipo">Sencilla</span>
+            <h3>Casa Melena</h3>
+            <p>Una sola página directa: servicios con precio, fotos, opiniones, horario y cómo llegar.</p>
+            <span class="ver">Ver la plantilla</span>
+          </span>
+        </a>
+        <a class="plantilla" href="peluqueria-salon/">
+          <img src="https://images.unsplash.com/photo-1554519934-e32b1629d9ee?auto=format&amp;fit=crop&amp;w=1100&amp;h=900&amp;q=70" alt="" width="1100" height="900" loading="lazy">
+          <span class="info">
+            <span class="tipo tipo--completa">Completa</span>
+            <h3>Galerna</h3>
+            <p>Estilo revista: antes y después deslizable, galería por técnica, equipo, novias y preguntas frecuentes.</p>
+            <span class="ver">Ver la plantilla</span>
+          </span>
+        </a>
+      </div>
+      <p class="nota">Los negocios de muestra son inventados. Tu web lleva tu nombre, tus precios, tu horario y tus fotos.</p>
+    </div>
+  </dialog>
+
+  <dialog id="p-estetica" autofocus aria-labelledby="t-estetica">
+    <div class="panel">
+      <header>
+        <h2 id="t-estetica">Estética<span>.</span></h2>
+        <button class="cerrar" type="button" data-cierra>
+          <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 2l10 10M12 2L2 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Cerrar
+        </button>
+      </header>
+      <div class="dos">
+        <a class="plantilla" href="estetica/">
+          <img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&amp;fit=crop&amp;w=1100&amp;h=900&amp;q=70" alt="" width="1100" height="900" loading="lazy">
+          <span class="info">
+            <span class="tipo">Sencilla</span>
+            <h3>Lacada</h3>
+            <p>Una sola página directa: servicios con precio, fotos, opiniones, horario y cómo llegar.</p>
+            <span class="ver">Ver la plantilla</span>
+          </span>
+        </a>
+        <a class="plantilla" href="estetica-clinica/">
+          <img src="https://images.unsplash.com/photo-1581182800629-7d90925ad072?auto=format&amp;fit=crop&amp;w=1100&amp;h=900&amp;q=70" alt="" width="1100" height="900" loading="lazy">
+          <span class="info">
+            <span class="tipo tipo--completa">Completa</span>
+            <h3>Linde</h3>
+            <p>Marfil y piedra: tratamientos por categoría, precios con duración, antes y después y tarjeta regalo.</p>
+            <span class="ver">Ver la plantilla</span>
+          </span>
+        </a>
+      </div>
+      <p class="nota">Los negocios de muestra son inventados. Tu web lleva tu nombre, tus precios, tu horario y tus fotos.</p>
+    </div>
+  </dialog>
+
+  <script>
+    (function () {
+      document.querySelectorAll('[data-abre]').forEach(function (boton) {
+        var panel = document.getElementById(boton.dataset.abre);
+        if (!panel || typeof panel.showModal !== 'function') return;
+        boton.addEventListener('click', function () { panel.showModal(); });
+      });
+      document.querySelectorAll('dialog').forEach(function (panel) {
+        panel.querySelector('[data-cierra]').addEventListener('click', function () { panel.close(); });
+        // Pulsar fuera del panel (en el fondo oscuro) también lo cierra
+        panel.addEventListener('click', function (e) { if (e.target === panel) panel.close(); });
+      });
+    })();
+  </script>
 </body>
 </html>
