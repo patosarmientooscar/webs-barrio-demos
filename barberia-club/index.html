@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<!-- Plantilla «Club». Se genera con herramientas/generar.mjs: no edites index.html, cambia negocio.js y vuelve a generar. -->
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hierro &amp; Espuma · Barbería clásica en Tetuán, Madrid</title>
+  <meta name="description" content="Barbería de oficio en Tetuán: corte a tijera y máquina, degradados, arreglo de barba y afeitado con navaja y toalla caliente. Reserva por WhatsApp.">
+  <meta name="theme-color" content="#0d0c0b">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Hierro &amp; Espuma · Barbería clásica en Tetuán, Madrid">
+  <meta property="og:description" content="Barbería de oficio en Tetuán: corte a tijera y máquina, degradados, arreglo de barba y afeitado con navaja y toalla caliente. Reserva por WhatsApp.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1773904215697-e6c21fc27ac2?auto=format&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=70">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230d0c0b'/%3E%3Cellipse cx='16' cy='16' rx='11' ry='13' fill='none' stroke='%23c9a45c' stroke-width='1.5'/%3E%3Ctext x='16' y='21' font-family='Georgia' font-size='14' fill='%23ece4d4' text-anchor='middle'%3E%26amp;%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1773904215697-e6c21fc27ac2?auto=format&amp;fit=crop&amp;w=1600&amp;q=70" imagesrcset="https://images.unsplash.com/photo-1773904215697-e6c21fc27ac2?auto=format&amp;fit=crop&amp;w=800&amp;q=70 800w, https://images.unsplash.com/photo-1773904215697-e6c21fc27ac2?auto=format&amp;fit=crop&amp;w=1600&amp;q=70 1600w, https://images.unsplash.com/photo-1773904215697-e6c21fc27ac2?auto=format&amp;fit=crop&amp;w=2400&amp;q=70 2400w" imagesizes="100vw">
+  <link rel="preload" as="font" type="font/woff2" href="fuentes/cinzel-400_700.woff2" crossorigin>
+  <link rel="stylesheet" href="css/piezas.css">
+  <link rel="stylesheet" href="estilos.css">
+  <script>(function(d){if(!matchMedia('(prefers-reduced-motion: reduce)').matches){d.documentElement.classList.add('mov');setTimeout(function(){if(!d.documentElement.classList.contains('con-movimiento'))d.documentElement.classList.remove('mov')},4000)}})(document)</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"HairSalon","name":"Hierro & Espuma","telephone":"+34600000000","priceRange":"€€","image":"https://images.unsplash.com/photo-1773904215697-e6c21fc27ac2?auto=format&fit=crop&w=1200&h=630&q=70","address":{"@type":"PostalAddress","streetAddress":"Calle del Marqués de Viana 14","addressLocality":"Madrid","postalCode":"28039","addressCountry":"ES"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday"],"opens":"16:00","closes":"20:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday"],"opens":"10:00","closes":"14:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Friday"],"opens":"10:00","closes":"20:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday"],"opens":"09:30","closes":"15:00"}],"sameAs":["https://www.instagram.com/"]}</script>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.3.5"></script>
+</head>
+<body>
+  <svg width="0" height="0" class="iconos" aria-hidden="true">
+    <symbol id="i-estrella" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></symbol>
+    <symbol id="i-izq" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M15 5l-7 7 7 7"/></symbol>
+    <symbol id="i-der" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M9 5l7 7-7 7"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-adorno" viewBox="0 0 140 12"><path fill="none" stroke="currentColor" d="M0 6h58M82 6h58"/><path fill="currentColor" d="M70 0l6 6-6 6-6-6z"/><circle cx="58" cy="6" r="1.5" fill="currentColor"/><circle cx="82" cy="6" r="1.5" fill="currentColor"/></symbol>
+  </svg>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera" data-cabecera>
+    <div class="contenedor cabecera__fila">
+      <a class="marca" href="#inicio" aria-label="Hierro &amp; Espuma, inicio">Hierro &amp; Espuma</a>
+      <button class="hamburguesa" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú" data-menu-boton><span></span></button>
+      <nav class="nav" id="menu" aria-label="Menú principal" data-menu>
+        <a href="#casa">La casa</a>
+        <a href="#carta">Precios</a>
+        <a href="#barberos">Barberos</a>
+        <a href="#trabajo">Trabajo</a>
+        <a href="#visita">Dónde estamos</a>
+        <a class="nav__cita" href="https://wa.me/34600000000?text=Hola%2C%20quiero%20reservar%20cita%20en%20Hierro%20%26%20Espuma" target="_blank" rel="noopener">Reservar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" id="inicio" data-hero aria-labelledby="titulo-hero">
+      <img class="hero__foto" data-hero-foto src="https://images.unsplash.com/photo-1773904215697-e6c21fc27ac2?auto=format&amp;fit=crop&amp;w=1600&amp;q=70" srcset="https://images.unsplash.com/photo-1773904215697-e6c21fc27ac2?auto=format&amp;fit=crop&amp;w=800&amp;q=70 800w, https://images.unsplash.com/photo-1773904215697-e6c21fc27ac2?auto=format&amp;fit=crop&amp;w=1600&amp;q=70 1600w, https://images.unsplash.com/photo-1773904215697-e6c21fc27ac2?auto=format&amp;fit=crop&amp;w=2400&amp;q=70 2400w" sizes="100vw" width="1600" height="1067" alt="Sillones de barbero de cuero y latón bajo lámparas de luz cálida" fetchpriority="high">
+      <div class="contenedor hero__texto">
+        <p class="hero__desde" data-intro><svg class="adorno" aria-hidden="true"><use href="#i-adorno"/></svg><span>Hierro &amp; Espuma · Desde 2011</span></p>
+        <h1 id="titulo-hero" data-intro data-lineas>Barbería de oficio en Tetuán</h1>
+        <p class="hero__lema" data-intro>Corte a tijera y máquina, arreglo de barba y afeitado con navaja y toalla caliente. Sin prisas.</p>
+        <div class="hero__botones" data-intro>
+          <a class="boton" href="https://wa.me/34600000000?text=Hola%2C%20quiero%20reservar%20cita%20en%20Hierro%20%26%20Espuma" target="_blank" rel="noopener">Reservar por WhatsApp</a>
+          <a class="boton boton--hueco" href="tel:+34600000000">600 000 000</a>
+        </div>
+      </div>
+      <div class="hero__barra">
+        <div class="contenedor hero__barra-fila">
+          <p class="estado" data-horario="{&quot;lunes&quot;:[[&quot;16:00&quot;,&quot;20:30&quot;]],&quot;martes&quot;:[[&quot;10:00&quot;,&quot;14:00&quot;],[&quot;16:00&quot;,&quot;20:30&quot;]],&quot;miercoles&quot;:[[&quot;10:00&quot;,&quot;14:00&quot;],[&quot;16:00&quot;,&quot;20:30&quot;]],&quot;jueves&quot;:[[&quot;10:00&quot;,&quot;14:00&quot;],[&quot;16:00&quot;,&quot;20:30&quot;]],&quot;viernes&quot;:[[&quot;10:00&quot;,&quot;20:30&quot;]],&quot;sabado&quot;:[[&quot;09:30&quot;,&quot;15:00&quot;]],&quot;domingo&quot;:[]}">Lunes 16–20:30 h · Martes a jueves 10–14 y 16–20:30 h · Viernes 10–20:30 h · Sábado 9:30–15 h</p>
+          <p><span class="estrellas" aria-hidden="true"><svg><use href="#i-estrella"/></svg><svg><use href="#i-estrella"/></svg><svg><use href="#i-estrella"/></svg><svg><use href="#i-estrella"/></svg><svg><use href="#i-estrella"/></svg></span> 4,8 en Google · 312 reseñas</p>
+          <p>Calle del Marqués de Viana 14 · Tetuán</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="casa" id="casa" aria-labelledby="titulo-casa">
+      <div class="contenedor casa__rejilla">
+        <div class="ovalo" data-foto>
+          <img data-parallax="10" src="https://images.unsplash.com/photo-1553521041-d168abd31de3?auto=format&amp;fit=crop&amp;w=800&amp;h=1040&amp;q=70" width="800" height="1040" alt="Retrato en blanco y negro de Rafa con unas tijeras en la mano" loading="lazy">
+        </div>
+        <div class="casa__texto">
+          <svg class="adorno" aria-hidden="true"><use href="#i-adorno"/></svg>
+          <h2 id="titulo-casa" class="titulo" data-lineas>El maestro</h2>
+          <p>Rafa aprendió el oficio en la barbería de su tío en Cuatro Caminos, barriendo pelo antes de coger una navaja. Treinta años después sigue cortando como le enseñaron: mirando la cabeza antes de tocarla.</p>
+          <p>En Hierro &amp; Espuma no hay pantallas ni música a todo volumen. Hay buen café, conversación si te apetece y el tiempo que haga falta para que salgas como entraste a buscar.</p>
+          <p class="casa__firma">Rafa Ortega, fundador</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="carta" id="carta" aria-labelledby="titulo-carta">
+      <div class="contenedor">
+        <header class="cabeza">
+          <svg class="adorno" aria-hidden="true"><use href="#i-adorno"/></svg>
+          <h2 id="titulo-carta" class="titulo" data-lineas>La carta</h2>
+        </header>
+        <div class="carta__rejilla">
+          <div class="carta__grupo">
+            <h3>Cortes</h3>
+            <ul>
+              <li>
+                <p class="carta__fila"><span>Corte clásico</span><i aria-hidden="true"></i><b>18 €</b></p>
+                <p class="carta__detalle">Tijera y máquina, lavado y peinado</p>
+              </li>
+              <li>
+                <p class="carta__fila"><span>Degradado</span><i aria-hidden="true"></i><b>20 €</b></p>
+                <p class="carta__detalle">Fade a navaja o a cero</p>
+              </li>
+              <li>
+                <p class="carta__fila"><span>Corte infantil</span><i aria-hidden="true"></i><b>13 €</b></p>
+                <p class="carta__detalle">Hasta 12 años</p>
+              </li>
+              <li>
+                <p class="carta__fila"><span>Rapado</span><i aria-hidden="true"></i><b>10 €</b></p>
+                <p class="carta__detalle">Máquina a un solo número</p>
+              </li>
+            </ul>
+          </div>
+          <div class="carta__grupo">
+            <h3>Barba y navaja</h3>
+            <ul>
+              <li>
+                <p class="carta__fila"><span>Arreglo de barba</span><i aria-hidden="true"></i><b>12 €</b></p>
+                <p class="carta__detalle">Perfilado con navaja y aceite</p>
+              </li>
+              <li>
+                <p class="carta__fila"><span>Afeitado clásico</span><i aria-hidden="true"></i><b>18 €</b></p>
+                <p class="carta__detalle">Toalla caliente, espuma y navaja</p>
+              </li>
+              <li>
+                <p class="carta__fila"><span>Corte y barba</span><i aria-hidden="true"></i><b>28 €</b></p>
+                <p class="carta__detalle">El servicio completo</p>
+              </li>
+              <li>
+                <p class="carta__fila"><span>Ritual completo</span><i aria-hidden="true"></i><b>38 €</b></p>
+                <p class="carta__detalle">Corte, afeitado y masaje facial</p>
+              </li>
+            </ul>
+          </div>
+          <figure class="carta__foto" data-foto><img data-parallax="12" src="https://images.unsplash.com/photo-1592647420148-bfcc177e2117?auto=format&amp;fit=crop&amp;w=800&amp;h=1100&amp;q=70" width="800" height="1100" alt="Sillón de barbero tapizado en cuero granate" loading="lazy"></figure>
+        </div>
+        <p class="carta__cta"><a class="boton" href="https://wa.me/34600000000?text=Hola%2C%20quiero%20reservar%20cita%20en%20Hierro%20%26%20Espuma" target="_blank" rel="noopener">Reservar por WhatsApp</a></p>
+      </div>
+    </section>
+
+    <section class="como" aria-labelledby="titulo-como">
+      <div class="contenedor">
+        <h2 id="titulo-como" class="sr">Cómo funciona</h2>
+        <ol class="como__lista" data-escalonado>
+          <li>
+            <h3>Reserva</h3>
+            <p>Por WhatsApp o por teléfono. Te damos hora y la respetamos.</p>
+          </li>
+          <li>
+            <h3>Siéntate</h3>
+            <p>Un café, el periódico y el sillón. Aquí no se corre.</p>
+          </li>
+          <li>
+            <h3>Paga aquí</h3>
+            <p>En efectivo, con tarjeta o con el móvil. Sin pagos por adelantado.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="barberos" id="barberos" aria-labelledby="titulo-barberos">
+      <div class="contenedor">
+        <header class="cabeza">
+          <svg class="adorno" aria-hidden="true"><use href="#i-adorno"/></svg>
+          <h2 id="titulo-barberos" class="titulo" data-lineas>Los barberos</h2>
+        </header>
+        <ul class="barberos__lista" data-escalonado>
+          <li>
+            <figure><img src="https://images.unsplash.com/photo-1619233543112-fe382ff3693d?auto=format&amp;fit=crop&amp;w=640&amp;h=800&amp;q=70" width="640" height="800" alt="Retrato de Rafa, barbero" loading="lazy"></figure>
+            <h3>Rafa</h3>
+            <p>Navaja y afeitado clásico</p>
+          </li>
+          <li>
+            <figure><img src="https://images.unsplash.com/photo-1562004760-aceed7bb0fe3?auto=format&amp;fit=crop&amp;w=640&amp;h=800&amp;q=70" width="640" height="800" alt="Retrato de Dani, barbero" loading="lazy"></figure>
+            <h3>Dani</h3>
+            <p>Degradados y diseño</p>
+          </li>
+          <li>
+            <figure><img src="https://images.unsplash.com/photo-1774294067490-b7e2a5964cf5?auto=format&amp;fit=crop&amp;w=640&amp;h=800&amp;q=70" width="640" height="800" alt="Retrato de Moha, barbero" loading="lazy"></figure>
+            <h3>Moha</h3>
+            <p>Barbas y corte a tijera</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="trabajo" id="trabajo" aria-labelledby="titulo-trabajo" data-galeria>
+      <div class="contenedor">
+        <header class="cabeza">
+          <svg class="adorno" aria-hidden="true"><use href="#i-adorno"/></svg>
+          <h2 id="titulo-trabajo" class="titulo" data-lineas>El trabajo</h2>
+          <p>Cortes y barbas de esta semana. Toca una foto para verla en grande.</p>
+        </header>
+        <ul class="trabajo__rejilla">
+          <li><a href="https://images.unsplash.com/photo-1582771498000-8ad44e6c84db?auto=format&amp;fit=crop&amp;w=1800&amp;q=70" data-ampliar="Tupé clásico peinado hacia atrás, recién cortado"><img src="https://images.unsplash.com/photo-1582771498000-8ad44e6c84db?auto=format&amp;fit=crop&amp;w=800&amp;h=800&amp;q=70" width="800" height="800" alt="Tupé clásico peinado hacia atrás, recién cortado" loading="lazy"></a></li>
+          <li><a href="https://images.unsplash.com/photo-1733995471061-eb3235d212b1?auto=format&amp;fit=crop&amp;w=1800&amp;q=70" data-ampliar="Afeitado con espuma y navaja"><img src="https://images.unsplash.com/photo-1733995471061-eb3235d212b1?auto=format&amp;fit=crop&amp;w=800&amp;h=800&amp;q=70" width="800" height="800" alt="Afeitado con espuma y navaja" loading="lazy"></a></li>
+          <li><a href="https://images.unsplash.com/photo-1532710093739-9470acff878f?auto=format&amp;fit=crop&amp;w=1800&amp;q=70" data-ampliar="Brocha de afeitar con espuma, en blanco y negro"><img src="https://images.unsplash.com/photo-1532710093739-9470acff878f?auto=format&amp;fit=crop&amp;w=800&amp;h=800&amp;q=70" width="800" height="800" alt="Brocha de afeitar con espuma, en blanco y negro" loading="lazy"></a></li>
+          <li><a href="https://images.unsplash.com/photo-1599351431529-5a74f50ef2e7?auto=format&amp;fit=crop&amp;w=1800&amp;q=70" data-ampliar="Degradado a máquina en la nuca"><img src="https://images.unsplash.com/photo-1599351431529-5a74f50ef2e7?auto=format&amp;fit=crop&amp;w=800&amp;h=800&amp;q=70" width="800" height="800" alt="Degradado a máquina en la nuca" loading="lazy"></a></li>
+          <li><a href="https://images.unsplash.com/photo-1792523297859-6b92444b583c?auto=format&amp;fit=crop&amp;w=1800&amp;q=70" data-ampliar="Dos sillones de barbero negros con detalles dorados"><img src="https://images.unsplash.com/photo-1792523297859-6b92444b583c?auto=format&amp;fit=crop&amp;w=800&amp;h=800&amp;q=70" width="800" height="800" alt="Dos sillones de barbero negros con detalles dorados" loading="lazy"></a></li>
+          <li><a href="https://images.unsplash.com/photo-1512864084360-7c0c4d0a0845?auto=format&amp;fit=crop&amp;w=1800&amp;q=70" data-ampliar="Arreglo de barba con tijera"><img src="https://images.unsplash.com/photo-1512864084360-7c0c4d0a0845?auto=format&amp;fit=crop&amp;w=800&amp;h=800&amp;q=70" width="800" height="800" alt="Arreglo de barba con tijera" loading="lazy"></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="opiniones" aria-labelledby="titulo-opiniones" data-desliza>
+      <div class="contenedor">
+        <header class="opiniones__cabeza">
+          <div>
+            <h2 id="titulo-opiniones" class="titulo" data-lineas>Lo que se dice en el sillón</h2>
+            <p class="opiniones__nota"><b>4,8</b><span class="estrellas" aria-hidden="true"><svg><use href="#i-estrella"/></svg><svg><use href="#i-estrella"/></svg><svg><use href="#i-estrella"/></svg><svg><use href="#i-estrella"/></svg><svg><use href="#i-estrella"/></svg></span><span>312 reseñas en Google</span></p>
+          </div>
+          <div class="desliza__flechas">
+            <button type="button" data-desliza-ant aria-label="Reseñas anteriores"><svg><use href="#i-izq"/></svg></button>
+            <button type="button" data-desliza-sig aria-label="Más reseñas"><svg><use href="#i-der"/></svg></button>
+          </div>
+        </header>
+        <ul class="opiniones__pista" data-pista>
+          <li>
+            <blockquote>
+              <span class="estrellas" aria-label="5 de 5"><svg><use href="#i-estrella"/></svg><svg><use href="#i-estrella"/></svg><svg><use href="#i-estrella"/></svg><svg><use href="#i-estrella"/></svg><svg><use href="#i-estrella"/></svg></span>
+              <p>«Llevo cinco años viniendo y no me corto en otro sitio. Rafa sabe lo que te queda bien antes de que te sientes.»</p>
+              <footer>Javier P.</footer>
+            </blockquote>
+          </li>
+          <li>
+            <blockquote>
+              <span class="estrellas" aria-label="5 de 5"><svg><use href="#i-estrella"/></svg><svg><use href="#i-estrella"/></svg><svg><use href="#i-estrella"/></svg><svg><use href="#i-estrella"/></svg><svg><use href="#i-estrella"/></svg></span>
+              <p>«El afeitado con toalla caliente es otra liga. Salí como nuevo y sin un solo corte.»</p>
+              <footer>Óscar M.</footer>
+            </blockquote>
+          </li>
+          <li>
+            <blockquote>
+              <span class="estrellas" aria-label="5 de 5"><svg><use href="#i-estrella"/></svg><svg><use href="#i-estrella"/></svg><svg><use href="#i-estrella"/></svg><svg><use href="#i-estrella"/></svg><svg><use href="#i-estrella"/></svg></span>
+              <p>«Puntuales, buen ambiente y precio justo. Dani hace los mejores degradados del barrio.»</p>
+              <footer>Luis G.</footer>
+            </blockquote>
+          </li>
+          <li>
+            <blockquote>
+              <span class="estrellas" aria-label="5 de 5"><svg><use href="#i-estrella"/></svg><svg><use href="#i-estrella"/></svg><svg><use href="#i-estrella"/></svg><svg><use href="#i-estrella"/></svg><svg><use href="#i-estrella"/></svg></span>
+              <p>«Traje a mi hijo por primera vez y lo trataron como a un cliente más. Vuelve encantado.»</p>
+              <footer>Adrián S.</footer>
+            </blockquote>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="visita" id="visita" aria-labelledby="titulo-visita">
+      <div class="contenedor visita__rejilla">
+        <div class="visita__texto">
+          <svg class="adorno" aria-hidden="true"><use href="#i-adorno"/></svg>
+          <h2 id="titulo-visita" class="titulo" data-lineas>Dónde estamos</h2>
+          <address>Calle del Marqués de Viana 14<br>28039 Madrid</address>
+          <p class="visita__llegar">Metro Tetuán, salida Bravo Murillo</p>
+          <p class="estado" data-horario="{&quot;lunes&quot;:[[&quot;16:00&quot;,&quot;20:30&quot;]],&quot;martes&quot;:[[&quot;10:00&quot;,&quot;14:00&quot;],[&quot;16:00&quot;,&quot;20:30&quot;]],&quot;miercoles&quot;:[[&quot;10:00&quot;,&quot;14:00&quot;],[&quot;16:00&quot;,&quot;20:30&quot;]],&quot;jueves&quot;:[[&quot;10:00&quot;,&quot;14:00&quot;],[&quot;16:00&quot;,&quot;20:30&quot;]],&quot;viernes&quot;:[[&quot;10:00&quot;,&quot;20:30&quot;]],&quot;sabado&quot;:[[&quot;09:30&quot;,&quot;15:00&quot;]],&quot;domingo&quot;:[]}"></p>
+          <table class="horario">
+            <caption class="sr">Horario</caption>
+            <tr><th scope="row">Lunes</th><td><span>16:00 – 20:30</span></td></tr>
+            <tr><th scope="row">Martes a jueves</th><td><span>10:00 – 14:00</span><span>16:00 – 20:30</span></td></tr>
+            <tr><th scope="row">Viernes</th><td><span>10:00 – 20:30</span></td></tr>
+            <tr><th scope="row">Sábado</th><td><span>9:30 – 15:00</span></td></tr>
+            <tr><th scope="row">Domingo</th><td>Cerrado</td></tr>
+          </table>
+          <div class="botonera">
+            <a class="boton" href="https://wa.me/34600000000?text=Hola%2C%20quiero%20reservar%20cita%20en%20Hierro%20%26%20Espuma" target="_blank" rel="noopener">Reservar por WhatsApp</a>
+            <a class="boton boton--hueco" href="tel:+34600000000">600 000 000</a>
+            <a class="boton boton--hueco" href="https://www.google.com/maps/search/?api=1&amp;query=Calle%20del%20Marqu%C3%A9s%20de%20Viana%2014%2028039%20Madrid" target="_blank" rel="noopener">Cómo llegar</a>
+          </div>
+        </div>
+        <div class="mapa" data-mapa="https://www.google.com/maps?output=embed&amp;q=Hierro%20%26%20Espuma%2C%20Calle%20del%20Marqu%C3%A9s%20de%20Viana%2014%2C%2028039%2C%20Madrid">
+          <div class="mapa__aviso">
+            <p>El mapa es de Google y solo se carga si lo pides.</p>
+            <button type="button" data-titulo="Mapa: Hierro &amp; Espuma, Calle del Marqués de Viana 14">Ver el mapa</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p class="pie__gigante" aria-hidden="true">Hierro &amp; Espuma</p>
+      <div class="pie__rejilla">
+        <div>
+          <a class="marca" href="#inicio">Hierro &amp; Espuma</a>
+          <p>Barbería clásica en Tetuán. Corte, barba y navaja con cita previa.</p>
+        </div>
+        <div>
+          <h2>Horario</h2>
+          <ul><li>Lunes: 16:00 – 20:30</li><li>Martes a jueves: 10:00 – 14:00 y 16:00 – 20:30</li><li>Viernes: 10:00 – 20:30</li><li>Sábado: 9:30 – 15:00</li><li>Domingo: Cerrado</li></ul>
+        </div>
+        <div>
+          <h2>Contacto</h2>
+          <ul>
+            <li><a href="tel:+34600000000">+34 600 000 000</a></li>
+            <li><a href="https://wa.me/34600000000" target="_blank" rel="noopener">WhatsApp</a> · <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+            <li>Calle del Marqués de Viana 14, 28039 Madrid</li>
+          </ul>
+        </div>
+      </div>
+      <div class="pie__base"><span>© 2026 Hierro &amp; Espuma · Negocio ficticio de demostración</span><span><a href="legal.html">Aviso legal y privacidad</a> · Esta web no usa cookies</span></div>
+    </div>
+  </footer>
+
+  <dialog class="visor" data-visor aria-label="Foto ampliada">
+    <div class="visor__barra"><span data-visor-cuenta></span><button type="button" data-visor-cerrar aria-label="Cerrar"><svg><use href="#i-x"/></svg></button></div>
+    <figure><img alt=""><figcaption data-visor-pie></figcaption></figure>
+    <button class="visor__ant" type="button" data-visor-ant aria-label="Foto anterior"><svg><use href="#i-izq"/></svg></button>
+    <button class="visor__sig" type="button" data-visor-sig aria-label="Foto siguiente"><svg><use href="#i-der"/></svg></button>
+  </dialog>
+
+  <a class="flotante oculto" href="https://wa.me/34600000000?text=Hola%2C%20quiero%20reservar%20cita%20en%20Hierro%20%26%20Espuma" target="_blank" rel="noopener" aria-label="Reservar por WhatsApp" data-flotante><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.89-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.89-9.88 9.89zm8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.48-8.41z"/></svg></a>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/SplitText.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.32/dist/lenis.min.js" defer></script>
+  <script src="js/horario.js" defer></script>
+  <script src="js/movimiento.js" defer></script>
+  <script src="js/piezas.js" defer></script>
+</body>
+</html>

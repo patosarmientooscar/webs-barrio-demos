@@ -114,7 +114,7 @@
   cabecera();
   carrusel(reducido);
 
-  if (reducido || !window.gsap || !window.ScrollTrigger) return;
+  if (reducido || !window.gsap || !window.ScrollTrigger) { document.documentElement.classList.remove('mov'); return; }
   document.documentElement.classList.add('con-movimiento');
   gsap.registerPlugin(ScrollTrigger);
   if (window.SplitText) gsap.registerPlugin(SplitText);
